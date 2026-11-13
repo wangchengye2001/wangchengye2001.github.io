@@ -8,8 +8,8 @@ about:
   image-shape: round
   links:
     - icon: mailbox
-      text: 15265596190@163.com
-      href: mailto:15265596190@163.com
+      text: wangchengye2001@163.com
+      href: mailto:wangchengye2001@163.com
     - icon: github
       text: wangchengye2001
       href: https://github.com/wangchengye2001
